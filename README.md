@@ -1,4 +1,4 @@
-# CST-301/302 Lexical Analyzer Project
+# Lexical Analyzer Toolkit
 
 ## Overview
 Enhanced lexical analyzer (scanner) implementing the first phase of a compiler for a simple programming language. This project demonstrates comprehensive token recognition, error handling, and location tracking capabilities.
@@ -21,14 +21,14 @@ print(x + y);
 
 ## Project Features
 
-### ✅ **Core Requirements Met**
+### Core Features
 1. **Complete Token Recognition**: All keywords, identifiers, operators, and punctuation
 2. **Accurate Token Classification**: Each token correctly identified by type
 3. **Precise Error Location**: Line and column numbers for all lexical errors
 4. **Source Code Certification**: Clear pass/fail indication with statistics
 5. **Parser Integration Ready**: Return statements commented out for standalone testing
 
-### ✅ **Enhanced Features**
+### Additional Features
 - **Comprehensive Error Handling**: Detailed error messages with context
 - **Location Tracking**: Line and column position for every token
 - **Statistical Reporting**: Token counts, error counts, character counts
@@ -38,12 +38,12 @@ print(x + y);
 ## File Structure
 
 ```
-├── scanner.l          # Enhanced Flex lexical analyzer specification
-├── parser.y           # Bison parser grammar (for integration)
-├── Makefile          # Build system for standalone and integrated modes
-├── test.c            # Valid test program demonstrating all features
-├── test_errors.c     # Error test cases for comprehensive validation
-└── README.md         # This documentation file
+  scanner.l          # Enhanced Flex lexical analyzer specification
+  parser.y           # Bison parser grammar (for integration)
+  Makefile           # Build system for standalone and integrated modes
+  test.c             # Valid test program demonstrating all features
+  test_errors.c      # Error test cases for comprehensive validation
+  README.md          # This documentation file
 ```
 
 ## Installation & Setup
@@ -110,7 +110,7 @@ echo "int x; x = 42; print(x);" | ./lexer
 
 ### Valid Input (`int x; x = 42;`)
 ```
-CST-301/302 Lexical Analyzer
+Lexical Analyzer
 Enhanced Version with Error Tracking
 ==================================================
 Processing file: test.c
@@ -132,7 +132,7 @@ Statistics:
   Tokens successfully recognized: 6
   Lexical errors found: 0
 
-✓ CERTIFICATION: Source code is lexically CORRECT
+CERTIFICATION: Source code is lexically CORRECT
   All characters have been successfully tokenized.
   No lexical errors detected.
   Ready for syntax analysis phase.
@@ -151,7 +151,7 @@ Line 2, Col 4: TOKEN=OPERATOR     LEXEME='='
 Line 2, Col 6: TOKEN=INTEGER      LEXEME='10'
 Line 2, Col 8: TOKEN=PUNCTUATION  LEXEME=';'
 
-✗ CERTIFICATION: Source code contains lexical ERRORS
+CERTIFICATION: Source code contains lexical ERRORS
   2 lexical error(s) must be fixed before proceeding.
   Please correct the errors and re-run the lexical analyzer.
 ```
@@ -160,13 +160,13 @@ Line 2, Col 8: TOKEN=PUNCTUATION  LEXEME=';'
 
 ### Token Recognition Patterns
 ```c
-"int"           → INT keyword token
-"print"         → PRINT keyword token  
-[a-zA-Z_][a-zA-Z0-9_]* → Identifier token
-[0-9]+          → Integer literal token
-"+"             → Addition operator token
-"="             → Assignment operator token
-[;()]           → Punctuation tokens
+"int"           -> INT keyword token
+"print"         -> PRINT keyword token
+[a-zA-Z_][a-zA-Z0-9_]* -> Identifier token
+[0-9]+          -> Integer literal token
+"+"             -> Addition operator token
+"="             -> Assignment operator token
+[;()]           -> Punctuation tokens
 ```
 
 ### Error Handling Strategy
@@ -202,7 +202,7 @@ Line 2, Col 8: TOKEN=PUNCTUATION  LEXEME=';'
 
 ## Project Completion Status
 
-### ✅ **Requirements Fulfilled**
+### Requirements Fulfilled
 - [x] Recognizes every valid keyword, expression, or construct
 - [x] Returns correct token and its kind  
 - [x] Generates lexical errors with exact location
@@ -211,18 +211,16 @@ Line 2, Col 8: TOKEN=PUNCTUATION  LEXEME=';'
 - [x] Extensive code comments throughout
 - [x] Professional documentation and testing
 
-### 🎯 **Quality Metrics**
+### Quality Metrics
 - **Code Coverage**: 100% of grammar constructs supported
 - **Error Detection**: Comprehensive invalid character handling
 - **Documentation**: Extensive comments explaining all functionality
 - **Testing**: Complete validation with positive and negative test cases
 - **Integration**: Ready for next compiler phases
 
-## Author Information
-**Course**: CST-301/302 Compiler Design  
-**Project**: Lexical Analyzer Implementation  
-**Status**: Complete and Ready for Submission  
+## Status
+Stable and ready for integration into a full compiler pipeline.
 
 ---
 
-*This lexical analyzer represents the foundation for a complete compiler implementation, demonstrating professional software development practices and comprehensive error handling capabilities.*
+This lexical analyzer represents the foundation for a complete compiler implementation, demonstrating robust tokenization and error handling.
